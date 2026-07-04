@@ -1,0 +1,85 @@
+/* 
+
+-> Flexbox : Flexible Box Layout
+- It is a one-dimensional layout method for arranging items in rows or columns
+- components of flexbox;-
+    
+    1. flex container 
+    - the actual container in which we will arrange items
+    - we can make it my setting display to flex
+    - example : #div1{
+                    display : fkex;
+                    }
+    
+    2. main axis
+    - horizontal direction
+    
+    3. cross axis
+    - vertical directio
+
+    4. flex item
+    - items inside a flex container
+
+- To get directions, use :
+
+    1. flex-direction : row;(default)
+    2. flex-direction : row-reverse;
+    3. flex-direction : column;
+    4. flex-direction : column-reverse;
+
+- to manage space within a flex container, use :
+
+    1. justify content : flex start (from start of axis to end)
+    2. justify content : flex end (from end of axis to start)
+    3. justify content : center (in the center of container)
+    4. justify content : space evenly (give space evenly between elements)
+    5. justify content : space-between (give space between each element)
+    6. justify content : space around (divide remaining space between elements)
+*/
+
+body{
+    text-align: center;
+}
+
+div{
+    height: 100px;
+    width: 150px;
+    display:inline-block;
+    border: 2px solid black;
+}
+
+#container{
+    width:600px;
+    height:600px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items:center;
+    align-content: flex-start;
+}
+
+#box1{
+    background-color:blueviolet;
+}
+
+#box2{
+    background-color: brown;
+    height: 200px;
+}
+
+#box3{
+    background-color:green;
+    height: 75px;
+}
+
+#box4{
+    background-color:khaki;
+}
+
+#box5{
+    background-color:chocolate;
+}
+
+
+

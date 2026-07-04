@@ -1,0 +1,32 @@
+h1 {
+    /* alignment */
+    text-align: center;
+    text-decoration: line-through;
+    /* font size */
+    font-size: 50px;
+}
+
+a{
+    /* decoration */
+    text-decoration: none;
+}
+
+p{
+    /* thickness */
+    font-weight: 100;
+ 
+}
+
+#one{
+    /* font family */
+    font-family: cursive;
+    /* hieght taken by individual line */
+    line-height: 10;
+}
+
+#two{
+    /* font style */
+    font-style: italic;
+    /* convert text to uppercase/lowercase etc */
+    text-transform: uppercase;
+}

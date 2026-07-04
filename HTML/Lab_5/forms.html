@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>REGISTER FOR HTML5 GEEKS CLUB</h1>
+    <form method="post" action="https://jkorpela.fi/cgi-bin/echo.cgi">
+        
+        <h2><u>Personal Details</u></h2>
+        
+        <label for="first_name">First Name : </label>
+        <input type="text" id="first_name" placeholder="First name only" required>
+        
+        <label for="last_name">Last Name : </label>
+        <input type="text" id="last_name" placeholder="Last name only" required>
+        <br>
+
+        <label for="DOB">Date Of Birth : </label>
+        <input type="date" id="DOB" placeholder="dd/mm/yyyy" required>
+
+        <label for="age">Age : </label>
+        <input type="number" id="Age" min="5" max="100" default="21" required>
+        <br>
+        
+        <h3><u>Gender : </u></h3>
+        <label for ="male">MALE</label>
+        <input type="radio" id="male" name ="gender" value="m" ><br>
+        <label for="female">FEMALE</label>
+        <input type="radio" id="female" name="gender" value="f"><br><br>
+
+        <label for="email">Email ID : </label>
+        <input id="email" type="email" placeholder="abc@gmail.com" required>
+        <br>
+
+        <label for="website">Personal Website : </label>
+        <input id="website" type="url" required placeholder="http://www.mysite.com">
+        <br>
+
+        <label for="tele">Telephone : </label>
+        <input id="tele" type="tel" placeholder="Eg : +1-1234-5678" required>
+        <br>
+
+        <label for="skill">Html Skill Level [1-10] : </label>
+        <input type="range" id="skill" min="1" max="10" value="1" required>
+        <hr>
+
+        <h2><u>Billing Address</u></h2>
+        
+        <label for="add">Billing Address : </label>
+        <textarea id="add" rows="5" required></textarea>
+        <br>
+
+        <label for="pstcode">Postal Code : </label>
+        <input id="pstcode" type="number" size="4" maxlength="4" required>
+
+        <label for="states">State : </label>
+        <select id = "states"required>
+            <option for = "states" value="NSW">NSW</option>
+            <option for = "states" value="QLD" selected>QLD</option>
+            <option for = "states" value="SA">SA</option>
+            <option for = "states" value="TAS">TAS</option>
+            <option for = "states" value="VIC">VIC</option>
+            <option for = "states" value="WA">WA</option>
+        </select>
+        <hr>
+
+        <h2><u>Card Details</u></h2>
+        
+        <label for="card" required>Card Type : </label>
+        <label for="card">Amex</label>
+        <input type="radio" for="card" checked name="card_type">
+        <label for="card">Visa</label>
+        <input type="radio" for="card" name="card_type">
+        <label for="card">MasterCard</label>
+        <input type="radio" for="card" name="card_type">
+        <br>
+
+        <label for="cardname">Name on Card : </label>
+        <input id="cardname" placeholder="Same as the Card" type="text" required>
+        <br>
+
+        <label for="c_number">Card Number : </label>
+        <input id="c_number" type="number" required>
+        <br>
+
+        <label for="sec_code">Security Code  : </label>
+        <input id="sec_code" type="number" maxlength="3" minlength="3" required>
+        <br>
+
+        <label for="expiry">Expiry Date : </label>
+        <input type="month" required>
+        <hr>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear Form">
+
+    </form>
+</body>
+</html>

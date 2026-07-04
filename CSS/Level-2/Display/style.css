@@ -1,0 +1,45 @@
+/* 
+block elements : takes full width
+example - div,H1,H2 etc
+
+inline elements : doesnt take extra width than needed
+example - spam,button,a etc
+*/
+
+#abc{
+    background-color: pink;
+    /* div is a block element, so changing its display */
+    display : inline;
+    /* drawback using inline : you cannot customise top/bottom paddings and margins */
+}
+
+button{
+    /* button is an inline element, so changing its display */
+    background-color: green;
+    display: block;
+}
+
+/* inline-block :  Similar to inline but we can set margin and padding which can be done in inline*/
+
+.div{
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
+
+/* none : use to remove element from document flow, and no space is left for it aswell*/
+
+#para{
+    display: none;
+}
+
+/* Visibility - can be set to hidden, similar to none, but reserves space for the element */
+
+h1{
+    background-color: dodgerblue;
+    visibility: hidden;
+}
+
+

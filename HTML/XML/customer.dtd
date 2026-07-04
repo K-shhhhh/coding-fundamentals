@@ -1,0 +1,18 @@
+<!ELEMENT customer_records (customer+)>
+<!ELEMENT customer (name, dob, address?, phone_number, flybuys_number, purchase_records*)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT dob (#PCDATA)>
+<!ELEMENT address (#PCDATA)>
+<!ELEMENT phone_number (#PCDATA)>
+<!ELEMENT flybuys_number (#PCDATA)>
+<!ELEMENT purchase_records (purchase_date, purchase_time, store_ID, total_amount, items_purchased+)>
+<!ELEMENT purchase_date (#PCDATA)>
+<!ELEMENT purchase_time (#PCDATA)>
+<!ELEMENT store_ID (#PCDATA)>
+<!ELEMENT total_amount (#PCDATA)>
+<!ELEMENT items_purchased (item_code, item_name, unit_price, quantity, item_price)>
+<!ELEMENT item_code (#PCDATA)>
+<!ELEMENT item_name (#PCDATA)>
+<!ELEMENT unit_price (#PCDATA)>
+<!ELEMENT quantity (#PCDATA)>
+<!ELEMENT item_price (#PCDATA)>

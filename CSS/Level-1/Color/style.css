@@ -1,0 +1,28 @@
+/* external stylesheet linking */
+*{
+    color : black;
+}
+h3{
+    color : blueviolet
+}
+
+body{
+    background-color: rgb(194, 194, 63);
+}
+
+button{
+    color: brown;
+    background-color: #00ff00;
+}
+
+/* using id  */
+#headingtwo{
+    color:blue
+}
+
+/* using class */
+.Myclass{
+    color: magenta;
+}
+
+/* Priority is given to the style written later, not the one written firsr  */

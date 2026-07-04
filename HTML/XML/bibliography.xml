@@ -1,0 +1,56 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<!DOCTYPE bibliography[
+<!ELEMENT bibliography ((book|journal)+)>
+    <!ELEMENT book (author+, title, publisher?, year, URL*)>
+    <!ELEMENT author ((givenname|nickname)?, surname)> 
+    <!ELEMENT journal (author+,article_title, journal_name, volume_number, issue_number, page_numbers, year, URL*)>   
+    <!ELEMENT givenname (#PCDATA)>
+    <!ELEMENT nickname (#PCDATA)>
+    <!ELEMENT surname (#PCDATA)>
+    <!ELEMENT article_title (#PCDATA)>
+    <!ELEMENT journal_name (#PCDATA)>
+    <!ELEMENT volume_number (#PCDATA)>
+    <!ELEMENT issue_number (#PCDATA)>
+    <!ELEMENT page_numbers (#PCDATA)>
+    <!ELEMENT title (#PCDATA)>
+    <!ELEMENT publisher (#PCDATA)>
+    <!ELEMENT year (#PCDATA)>
+    <!ELEMENT URL (#PCDATA)>
+]>
+
+<bibliography>
+    <book>
+        <author>
+            <nickname>Fred</nickname>
+            <surname>Flintstone</surname>
+        </author>
+        <author>
+            <givenname>Helen</givenname>
+            <surname>James</surname>
+        </author>
+        <title>"Statistical Database Disclosure"</title>
+        <year>2006</year>
+        <URL>http://some.webadress.com</URL>
+        <URL>http://some.webadress.com</URL>
+    </book>
+    <book>
+        <author>
+            <surname>Simpson</surname>
+        </author>
+        <title>"Homer's Odyssey"</title>
+        <publisher>Springer Verlag</publisher>
+        <year>2004</year>
+    </book>
+    <journal>
+        <author>
+            <givenname>Krish</givenname>
+            <surname>Longwani</surname>
+        </author>
+        <article_title>"Life in Singapore"</article_title>
+        <journal_name>"Journal 101"</journal_name>
+        <volume_number>10</volume_number>
+        <issue_number>123456</issue_number>
+        <page_numbers>300-400</page_numbers>
+        <year>2025</year>
+    </journal>
+</bibliography>

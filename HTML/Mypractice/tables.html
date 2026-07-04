@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* Basic styling to make the borders visible */
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse; /* Merges double borders into one line */
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My University Schedule</h2>
+
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+        </tr>
+
+        <tr>
+            <td>9:00 AM</td>
+            <td>Web Tech</td>
+            <td rowspan="2">Deep Sleep</td> 
+            <td>Java</td>
+        </tr>
+
+        <tr>
+            <td>10:00 AM</td>
+            <td>Project Mgmt</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>11:00 AM</td>
+            <td colspan="3" style="text-align: center;">LUNCH BREAK</td>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+/* 
+Background image : to put an imagine in background
+Background size : used to fit in the image as it can be pretty hard to get an clar image 
+format : 
+    - background-size : cover/contain/auto
+    - cover = photo should cover the whole area of the element with no empty space
+    - contain = like cover but may leave empty space or repeat
+    - auto = doesnt fit the photo, if it comes in element then okay otherwise no changes
+*/
+div{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    color: red;
+    border : 1px solid brown;
+    display: inline-block;
+}
+
+#box1{
+    background-image: url(Cat_Photo.jpg);
+    background-size: cover;
+}
+
+body{
+    background-image: url(Cat_Photo.jpg);
+    background-size: cover;
+}

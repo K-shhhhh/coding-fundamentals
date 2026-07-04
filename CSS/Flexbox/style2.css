@@ -1,0 +1,16 @@
+.outerdiv{
+    height: 400px;
+    width: 400px;
+    background-color: #0d121c;
+    color: aliceblue;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.innerdiv{
+    height: 100px;
+    width: 100px;
+    background-color:#f7a300;
+    color: black;
+}

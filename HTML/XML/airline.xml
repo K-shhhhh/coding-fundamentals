@@ -1,0 +1,53 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<!DOCTYPE airline[
+    <!ELEMENT airline (booking+)>
+    <!ELEMENT booking (passenger, address?, phone?, leg+)>
+    <!ELEMENT passenger (givenname, initials?, surname)>
+    <!ELEMENT leg (date, flight, depart, arrive, aircraft?)>
+        <!ATTLIST leg class CDATA #IMPLIED>
+    <!ELEMENT givenname (#PCDATA)>
+    <!ELEMENT initials (#PCDATA)>
+    <!ELEMENT surname (#PCDATA)>
+    <!ELEMENT date (#PCDATA)>
+    <!ELEMENT flight (#PCDATA)>
+    <!ELEMENT depart (#PCDATA)>
+    <!ELEMENT arrive (#PCDATA)>
+    <!ELEMENT aircraft (#PCDATA)>
+    <!ELEMENT address (#PCDATA)>
+    <!ELEMENT phone (#PCDATA)>
+    <!ENTITY B744 "Boeing 744">
+    <!ENTITY B73H "Boeing 737-800">
+]>
+
+<airline>
+    <booking>
+        <passenger>
+            <givenname>Paul</givenname>
+            <initials>J</initials>
+            <surname>Franks</surname>
+        </passenger>
+        <address>University of Newcastle, University Drive, Callaghan, 2308</address>
+        <phone>0249216175</phone>
+        
+        <leg class = "Economy">
+            <date>11 Aug 2003</date>
+            <flight>QF005</flight>
+            <depart>SYD, 15:45</depart>
+            <arrive>SIN, 21:35</arrive>
+            <aircraft>&B744;</aircraft>
+        </leg>
+        <leg class = "Economy">
+            <date>21 Aug 2003</date>
+            <flight>QF010</flight>
+            <depart>SIN, 19:45</depart>
+            <arrive>SIN, 21:35</arrive>
+        </leg>
+        <leg class = "Business">
+            <date>24 Aug 2003</date>
+            <flight>QF434</flight>
+            <depart>MEL, 13:00</depart>
+            <arrive>SYD, 14:20</arrive>
+            <aircraft>&B73H;</aircraft>
+        </leg>
+    </booking>
+</airline>

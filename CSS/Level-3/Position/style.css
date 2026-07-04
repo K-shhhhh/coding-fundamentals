@@ -1,0 +1,64 @@
+/* 
+-> Positions : how an element is positioned in a document
+- Types : 
+
+    1. Static
+    - Default position
+    - cant use any properties like top,bottom,z-index etc
+    
+    2. Relative
+    - Element is relative to itself
+    - example - top, right, bottom, left, z-index
+    
+    3. Absolute
+    - positioned relative to its closest non-static ancestor/parent
+    
+    4. Fixed
+    - postional relative to browser
+
+-> Z-Index 
+- Used for priority, integer values
+- Decides the stack level of elements
+- Overlapping elements with the larger z-index covers those with a smaller one 
+- Default order : write first (under), write last (over)
+- higher the z index, higher the priority and that element will be above the other if there is an overlapping
+
+*/
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    color: black;
+    border : 1px solid brown;
+    display: inline-block;
+}
+
+#box1{
+    position:static;
+}
+
+#box2{
+    position : relative;
+    top:150px;
+    left: 30px;
+}
+
+#box3{
+    /* parent of this box is the body tag, therefore it will shift relative to the body tag */
+    position : absolute;
+    top : 500px;
+}
+
+#box4{
+    /* doesnt matter if you scroll up or down, box4 will be fixed on browser screen */
+    position:fixed;
+    top:0px;
+    right: 100px;
+}
+
+#box5{
+    position:sticky;
+    /* when this box appears after scrolling, it will be fixed after it reaches the position that we decided */
+    top:0px;
+}

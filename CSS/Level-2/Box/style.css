@@ -1,0 +1,44 @@
+#div1{
+    background-color: blueviolet;
+    text-align: center;
+    /* dimensions of the div box */
+    height: 100px;
+    width: 200px;
+    /* common border attributes */
+    border-width: 10px;
+    border-style: dotted;
+    border-color: brown;
+    /* border shorthand */
+    border : 5px, solid, black;
+    /* curvy borders */
+    border-radius : 10px;
+    /* using margin */
+    margin-top: 50px;
+}
+
+#div2{ 
+    height: 150px;
+    width: 150px;
+    background-color: blueviolet;
+    text-align: center;
+    /* for a square box, putting border radius to 50% gives a circle */
+    border-radius: 50%;
+    /* using margin */
+    margin-top: 50px;
+}
+
+#div3{
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+    /* using margin */
+    margin-top: 50px;
+    /* using padding to move text within the box */
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    /* padding shorthand */
+    padding : 25px; /*25px for all sides */
+    padding : 25px 25px 25px 25px /*go clockwise [top->right->bottom->left]*/
+}

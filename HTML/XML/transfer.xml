@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE customer_records SYSTEM "customer.dtd">
+
+<customer_records>
+    <customer>
+        <name>Jane Doe</name>
+        <dob>1990-05-15</dob>
+        <address>123 Main Street</address>
+        <phone_number>555-1234</phone_number>
+        <flybuys_number>123456</flybuys_number>
+        
+        <purchase_records>
+            <purchase_date>2025-09-19</purchase_date>
+            <purchase_time>14:00</purchase_time>
+            <store_ID>101</store_ID>
+            <total_amount>50.00</total_amount>
+            <items_purchased>
+                <item_code>A101</item_code>
+                <item_name>Apples</item_name>
+                <unit_price>1.50</unit_price>
+                <quantity>5</quantity>
+                <item_price>7.50</item_price>
+            </items_purchased>
+        </purchase_records>
+
+        <purchase_records>
+            <purchase_date>2025-09-19</purchase_date>
+            <purchase_time>14:00</purchase_time>
+            <store_ID>101</store_ID>
+            <total_amount>50.00</total_amount>
+            <items_purchased>
+                <item_code>A101</item_code>
+                <item_name>Apples</item_name>
+                <unit_price>1.50</unit_price>
+                <quantity>5</quantity>
+                <item_price>7.50</item_price>
+            </items_purchased>
+        </purchase_records>
+    </customer>
+    
+    <customer>
+        <name>John Smith</name>
+        <dob>1985-11-20</dob>
+        <phone_number>555-5678</phone_number>
+        <flybuys_number>654321</flybuys_number>
+        
+        <purchase_records>
+            <purchase_date>2025-09-18</purchase_date>
+            <purchase_time>10:30</purchase_time>
+            <store_ID>102</store_ID>
+            <total_amount>75.50</total_amount>
+            <items_purchased>
+                <item_code>B202</item_code>
+                <item_name>Milk</item_name>
+                <unit_price>3.00</unit_price>
+                <quantity>2</quantity>
+                <item_price>6.00</item_price>
+            </items_purchased>
+            <items_purchased>
+                <item_code>C303</item_code>
+                <item_name>Bread</item_name>
+                <unit_price>2.50</unit_price>
+                <quantity>1</quantity>
+                <item_price>2.50</item_price>
+            </items_purchased>
+        </purchase_records>
+
+        <purchase_records>
+            <purchase_date>2025-09-18</purchase_date>
+            <purchase_time>10:30</purchase_time>
+            <store_ID>102</store_ID>
+            <total_amount>75.50</total_amount>
+            <items_purchased>
+                <item_code>B202</item_code>
+                <item_name>Milk</item_name>
+                <unit_price>3.00</unit_price>
+                <quantity>2</quantity>
+                <item_price>6.00</item_price>
+            </items_purchased>
+            <items_purchased>
+                <item_code>C303</item_code>
+                <item_name>Bread</item_name>
+                <unit_price>2.50</unit_price>
+                <quantity>1</quantity>
+                <item_price>2.50</item_price>
+            </items_purchased>
+        </purchase_records>
+        
+    </customer>
+</customer_records>

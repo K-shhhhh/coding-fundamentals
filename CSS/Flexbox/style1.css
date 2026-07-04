@@ -1,0 +1,18 @@
+ul{
+    background-color: #0d121c; 
+    padding: 15px 1cm;
+    border-bottom: 3px solid #f7a300;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none;
+    color:#f7a300;
+    list-style-type: none;
+}
+
+li{
+    list-style-type: none;
+}
+

@@ -1,0 +1,38 @@
+/* 
+-Relative units : (they will be according to the parent element)
+    
+    1. Percentage (%)
+    - Often used to define size relative to an elements parent object
+    - example : parent element hieght = 100px 
+                child element hieght = 50 i.e. 50px
+    
+    2. Em
+    - Font size of parent can be inherited by writing 1em
+    - other properties like width, will inherit the font size of element
+    - example : parent font size = 10px
+                child font size = 2em i.e. 20px
+                child width = 5em i.e. 100px
+
+    3. Rem (Root Em)
+    - Font size of root element (the element which is closest to the body tag)
+    - example : body font size = 16px
+                child hieght = 5rem i.e. 90px
+
+*/
+
+#box1{
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    font-size: 10px;
+}
+
+#box2{
+    height: 50px;
+    width: 30%;
+    background-color: yellow;
+    margin-left: 10%;
+    font-size: 2em;
+    width: 5em;
+    height: 5rem; 
+}
